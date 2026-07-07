@@ -1,0 +1,27 @@
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
+*.prof
+
+# Anchor
+.anchor/
+**/target/
+
+# Node
+node_modules/
+dist/
+build/
+*.log
+
+# Solana
+*.json
+*.keypair
+**/*.keypair
+.anchor/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
